@@ -1,0 +1,389 @@
+:root {
+  --bs-secondary-fg: #9ca3af;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 73px;
+}
+
+body {
+  background-color: #0b0e13;
+  color: #f1f1f1;
+  font-family: "Chakra Petch", sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Days One", sans-serif;
+}
+
+header {
+  background-color: #0b0e13;
+  border-bottom: 1px solid #1f2937;
+}
+
+.brand, .brand:hover, .text-lime {
+  color: #cbfe1c;
+}
+
+.nav-link:hover, .navbar-nav .nav-link.active {
+  color: #cbfe1c;
+}
+
+.navbar {
+  --bs-navbar-bg: transparent;
+  --bs-navbar-color: #f1f1f1;
+  --bs-navbar-hover-color: #cbfe1c;
+}
+
+.navbar-toggler {
+  border-radius: 0.375rem;
+  border: 1px solid transparent;
+  padding: 0.25rem 0.5rem;
+  color: #fff;
+  cursor: pointer;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler[aria-expanded="true"] {
+  border-color: #fff;
+}
+
+#menu {
+  flex-basis: 100%;
+  flex-grow: 1;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  #menu {
+    display: flex;
+    flex-basis: auto;
+    block-size: auto;
+  }
+}
+
+@media (max-width: 1023px) {
+  #menu .nav-link {
+    padding: 1.1rem 0;
+  }
+
+  .nav-actions {
+    border-top: 1px solid #1f2937;
+  }
+}
+
+.nav-icon {
+  color: #f1f1f1;
+  background: none;
+  justify-content: flex-start;
+}
+
+.nav-icon:hover {
+  color: #cbfe1c;
+  background: none;
+}
+
+.btn-lime {
+  background-color: #cbfe1c;
+  color: #0b0e13;
+  border: none;
+}
+
+.btn-lime:hover {
+  background-color: #a6d41a;
+  color: #0b0e13;
+}
+
+.btn-outline-lime {
+  color: #cbfe1c;
+  border: 2px solid #cbfe1c;
+}
+
+.btn-outline-lime:hover {
+  background-color: #cbfe1c;
+  color: #0b0e13;
+}
+
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shine::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, #ffffff66, transparent);
+  transition: left 0.6s;
+}
+
+.btn-shine:hover::before {
+  left: 100%;
+}
+
+.section-label {
+  letter-spacing: 0.2em;
+}
+
+.line {
+  width: 4rem;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #cbfe1c);
+}
+
+.section-label .line:last-child {
+  transform: scaleX(-1);
+}
+
+#hero {
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.hero-title {
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+}
+
+.hero-frame {
+  background: linear-gradient(to right, #cbfe1c, #4ade80);
+}
+
+.hero-img {
+  height: clamp(16rem, 40vw, 24rem);
+}
+
+.hero-badge {
+  bottom: -24px;
+  left: -24px;
+  background-color: #0b0e13;
+}
+
+.game-card {
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+}
+
+.game-card img {
+  aspect-ratio: 4 / 3;
+  transition: transform 0.5s;
+}
+
+.game-card:hover {
+  border-color: #cbfe1c;
+}
+
+.game-card:hover img {
+  transform: scale(1.08);
+}
+
+.game-info {
+  background: linear-gradient(to top, #cbfe1ccc, #cbfe1c66 40%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.game-card:hover .game-info {
+  opacity: 1;
+}
+
+.game-title {
+  color: #0b0e13;
+}
+
+.btn-arrow {
+  width: 3.5rem;
+  height: 3.5rem;
+  color: #9ca3af;
+  border: 2px solid #374151;
+}
+
+.btn-arrow:hover {
+  color: #cbfe1c;
+  border-color: #cbfe1c;
+}
+
+.service-card {
+  background-color: #1a1a1a;
+  border: 1px solid #1f2937;
+  transition: border-color 0.3s;
+}
+
+.service-card:hover {
+  border-color: #cbfe1c;
+}
+
+.service-icon {
+  width: 5rem;
+  height: 5rem;
+  color: #cbfe1c;
+  background-color: #1e293b;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.service-card:hover .service-icon {
+  background-color: #cbfe1c;
+  color: #0b0e13;
+}
+
+.separator {
+  width: 80%;
+  max-width: 600px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #cbfe1c 20%, #cbfe1c 80%, transparent);
+  box-shadow: 0 0 10px #cbfe1c, 0 0 20px #cbfe1c4d;
+}
+
+.sponsors {
+  isolation: isolate;
+}
+
+.marquee-track {
+  width: max-content;
+}
+
+.marquee-left {
+  animation: scroll-left 20s linear infinite;
+}
+
+.marquee-right {
+  animation: scroll-right 20s linear infinite;
+}
+
+@keyframes scroll-left {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-right {
+  from {
+    transform: translateX(-50%);
+  }
+}
+
+.logo-tile {
+  width: 6rem;
+  height: 6rem;
+  flex-shrink: 0;
+  background-color: #1f2937;
+  transition: background-color 0.3s;
+}
+
+.logo-tile:hover {
+  background-color: #374151;
+}
+
+.marquee-fade {
+  width: 8rem;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.fade-left {
+  background: linear-gradient(to right, #111827, transparent);
+}
+
+.fade-right {
+  background: linear-gradient(to left, #111827, transparent);
+}
+
+.sponsors-glow {
+  width: 1200px;
+  height: 350px;
+  z-index: -1;
+  background: radial-gradient(ellipse, #cbfe1cd9 0%, transparent 70%);
+}
+
+.team-card img {
+  height: 20rem;
+  filter: grayscale(1) brightness(0.9);
+  transition: filter 0.8s;
+}
+
+.team-card:hover img {
+  filter: none;
+}
+
+.team-overlay {
+  background: linear-gradient(to top, #000, #00000099 35%, transparent 70%);
+}
+
+.rotate-text {
+  writing-mode: vertical-rl;
+}
+
+.contact-section {
+  background: linear-gradient(135deg, #111827, #0b0e13);
+}
+
+.contact-card {
+  background-color: #1e293b;
+}
+
+.contact-icon {
+  width: 5rem;
+  height: 5rem;
+  background-color: #cbfe1c;
+  color: #0b0e13;
+}
+
+.community-card {
+  background: linear-gradient(to right, #cbfe1c, #00e676);
+  color: #0b0e13;
+}
+
+.social-btn {
+  width: 3.75rem;
+  height: 3.75rem;
+  background-color: #0b0e13;
+  color: #fff;
+}
+
+.social-btn:hover {
+  color: #cbfe1c;
+}
+
+.contact-form .form-control, .contact-form select.form-control {
+  background-color: #334155;
+  border-color: #475569;
+  color: #fff;
+}
+
+.contact-form select.form-control {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23f1f1f1' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+}
+
+.contact-form .form-control::placeholder {
+  color: #9ca3af;
+}
+
+.contact-form .form-control:focus, .contact-form select.form-control:focus {
+  border-color: #cbfe1c;
+  box-shadow: 0 0 0 0.2rem #cbfe1c40;
+}
+
+.contact-form .check {
+  --bs-check-checked-bg: #cbfe1c;
+  --bs-check-checked-border-color: #cbfe1c;
+}
+
+.footer {
+  background-color: #000;
+}
+
+.footer-link {
+  color: #9ca3af;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: #cbfe1c;
+}
